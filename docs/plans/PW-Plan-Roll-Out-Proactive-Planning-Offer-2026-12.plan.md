@@ -1,7 +1,7 @@
 ---
 title: Plan - Feature: Roll Out Proactive Planning Offer
 ticket: https://app.notion.com/p/PW-Plan-Feature-Roll-Out-Proactive-Planning-Offer-4290b9c6786f81ef91e0eaa81c5b4326
-status: in-progress
+status: shipped
 devTicketKey: PW:PW-Plan-Roll-Out-Proactive-Planning-Offer-2026-12
 agent: Codex
 branch: codex/grill-offer-workflow-rollout
@@ -11,6 +11,7 @@ reviewVerdict: pass
 reviewSession: 01a2329e-a789-79d0-852c-2a08bd212fd9
 baseBranch: main
 reviewFingerprint: 846c032a0730d00143334a18579b78bef5531f6146d8ff347c20590c4e4ff0b9
+pr: https://github.com/AaronPG095/my-minimalist-portfolio/pull/19
 ---
 
 # Roll Out Proactive Planning Offer
