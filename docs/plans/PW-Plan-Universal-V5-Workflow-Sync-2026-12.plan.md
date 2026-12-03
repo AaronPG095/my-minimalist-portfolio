@@ -1,7 +1,9 @@
 ---
 title: Plan - Feature: Universal V5 Workflow Sync
-ticket: 
-status: draft
+ticket: https://app.notion.com/p/PW-Plan-Feature-Universal-V5-Workflow-Sync-42b0b9c6786f8174ae6bea720de58379
+status: planned
+devTicketKey: PW:PW-Plan-Universal-V5-Workflow-Sync-2026-12
+agent: Codex
 ---
 # Universal V5 Workflow Sync
 
@@ -24,7 +26,7 @@ Sync Universal V5 AGENTS.md (HARD STOPS, response-style), dev-workflow skill, an
 
 ## Risks
 
-<What could go wrong and how it is contained.>
+Removing vendored ADW can leave stale command references and workflows. Inspect the migration diff, preserve repository configuration, and verify normal project commands after migration.
 
 ## Out of scope
 
@@ -32,7 +34,9 @@ None noted.
 
 ## Notes
 
-<Discoveries and decisions during implementation, including Aaron's plan approval.>
+> Approve these fleet writes
+
+Aaron approved completing this Universal V5 migration on 2026-12-03. Continue using the existing plan and verify the current migration branch before closeout.
 
 ## Progress log
 
