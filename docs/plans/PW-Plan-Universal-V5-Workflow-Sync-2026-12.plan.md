@@ -1,9 +1,11 @@
 ---
 title: Plan - Feature: Universal V5 Workflow Sync
 ticket: https://app.notion.com/p/PW-Plan-Feature-Universal-V5-Workflow-Sync-42b0b9c6786f8174ae6bea720de58379
-status: planned
+status: in-progress
 devTicketKey: PW:PW-Plan-Universal-V5-Workflow-Sync-2026-12
 agent: Codex
+branch: codex/universal-v5-workflow-sync
+worktree: my-minimalist-portfolio
 ---
 # Universal V5 Workflow Sync
 
