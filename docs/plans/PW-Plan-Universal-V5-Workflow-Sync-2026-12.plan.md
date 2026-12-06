@@ -6,6 +6,11 @@ devTicketKey: PW:PW-Plan-Universal-V5-Workflow-Sync-2026-12
 agent: Codex
 branch: codex/universal-v5-workflow-sync
 worktree: my-minimalist-portfolio
+reviewedBy: Codex
+reviewVerdict: pass
+reviewSession: codex-pw-reviewer
+baseBranch: main
+reviewFingerprint: 7f1e7fb8a43d37a8409fc85bddfa861bcb4e274fdd98ce9562bf6b091e3ddebf
 ---
 # Universal V5 Workflow Sync
 
@@ -43,3 +48,4 @@ Aaron approved completing this Universal V5 migration on 2026-12-03. Continue us
 ## Progress log
 
 <!-- One line per session, added with: node scripts/ticket.mjs log <plan> --agent <client> --message "<done>; next: <step>; open: <questions>" -->
+- 2026-12-06 16:14 UTC, Codex (review: pass): Universal Mode V5 sync verified; stale vendored skills removed via sync.mjs --universal --ensure-bridges [reviewer: codex-pw-reviewer]
