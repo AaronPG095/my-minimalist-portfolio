@@ -42,7 +42,7 @@ const projects: Project[] = [
     titleKey: 'projects.contextGatekeeper.title',
     descriptionKey: 'projects.contextGatekeeper.description',
     cardSummaryKey: 'projects.contextGatekeeper.cardSummary',
-    github: 'https://github.com/AaronPG095/Context-Gatekeeper-MCP',
+    github: 'https://github.com/AaronPG095/ContextPlane',
     technologies: ['TypeScript', 'Node.js', 'MCP', 'SQLite'],
   },
   {

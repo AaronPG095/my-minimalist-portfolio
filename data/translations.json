@@ -199,7 +199,7 @@
         "cardSummary": "Native Windows tray timer with floating widget, Pomodoro sets, xUnit tests, and SHA-256 self-updates."
       },
       "contextGatekeeper": {
-        "title": "Context-Gatekeeper-MCP",
+        "title": "ContextPlane",
         "description": "A local-first MCP server and CLI proxy that compresses verbose build, test, and diff outputs into a SQLite FTS5 index while providing AST symbol navigation (repo_map, symbol_outline, read_symbol, find_references) to keep coding-agent context lean.",
         "cardSummary": "Local-first MCP server & CLI proxy compressing verbose tool outputs into SQLite FTS5 with AST symbol navigation."
       },
@@ -450,7 +450,7 @@
         "cardSummary": "Nativer Windows-Tray-Timer mit schwebendem Widget, Pomodoro-Sets, xUnit-Tests und SHA-256-Updates."
       },
       "contextGatekeeper": {
-        "title": "Context-Gatekeeper-MCP",
+        "title": "ContextPlane",
         "description": "Ein Local-First-MCP-Server und CLI-Proxy, der lange Build-, Test- und Diff-Ausgaben in einen SQLite-FTS5-Index komprimiert und AST-Symbolnavigation (repo_map, symbol_outline, read_symbol, find_references) für schlanken Agent-Kontext bereitstellt.",
         "cardSummary": "Local-First-MCP-Server & CLI-Proxy mit SQLite-FTS5-Komprimierung und AST-Symbolnavigation."
       },
