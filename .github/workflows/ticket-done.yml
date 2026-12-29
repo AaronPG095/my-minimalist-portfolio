@@ -1,33 +1,28 @@
 name: Close ticket on merge
 
-# When a PR merges, set the Notion Task of each plan it changed to Done.
-# Needs the repository secret NOTION_TOKEN (Notion internal integration shared with the Tasks database);
-# without it the job logs a notice and does nothing.
-
 on:
-  pull_request:
-    branches: [main]
+  pull_request_target:
+    branches: ["main"]
     types: [closed]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Number of the merged pull request
+        required: true
+        type: string
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   close-ticket:
-    name: Set Notion Task to Done
-    if: github.event.pull_request.merged == true
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          ref: ${{ github.event.pull_request.merge_commit_sha }}
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      - name: Close tickets
-        env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-        run: node scripts/ticket.mjs ci-done --head ${{ github.event.pull_request.merge_commit_sha }}
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch))
+      || github.event.pull_request.merged == true
+    uses: AaronPG095/AI-Dev-Workflow/.github/workflows/reusable-ticket-done.yml@v10.2.0
+    with:
+      workflow-ref: v10.2.0
+      pr-number: ${{ format('{0}', inputs.pr || github.event.pull_request.number) }}
+    secrets:
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
