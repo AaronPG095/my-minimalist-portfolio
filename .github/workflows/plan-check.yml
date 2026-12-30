@@ -7,6 +7,6 @@ on:
 
 jobs:
   plan-check:
-    uses: AaronPG095/AI-Dev-Workflow/.github/workflows/reusable-plan-check.yml@v10.2.0
+    uses: AaronPG095/AI-Dev-Workflow/.github/workflows/reusable-plan-check.yml@v12.3.0
     with:
-      workflow-ref: v10.2.0
+      workflow-ref: 'v12.3.0'
