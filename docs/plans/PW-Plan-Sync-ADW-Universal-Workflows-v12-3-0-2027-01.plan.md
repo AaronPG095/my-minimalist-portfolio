@@ -11,6 +11,12 @@ impact:
 dependsOn: 
 devTicketKey: PW:PW-Plan-Sync-ADW-Universal-Workflows-v12-3-0-2027-01
 agent: Gemini
+reviewedBy: Gemini
+reviewVerdict: pass
+reviewSession: 928d0e4d-37af-415f-9db2-a961cd0459c7
+reviewProvenance: session-id
+baseBranch: main
+reviewFingerprint: 051fca5145e00d164ac22a8f25029482f1e69027cdfad1bd4e7967895ca0d21b
 ---
 # Sync ADW Universal Workflows v12.3.0
 
@@ -50,3 +56,4 @@ No application code or dependency changes.
 ## Progress log
 
 <!-- One line per session/review, added with `ticket.mjs log` or `ticket.mjs review` -->
+- 2027-01-02 13:22 UTC, Gemini (review: pass): Workflow files pin @v12.3.0 with single-quoted workflow-ref: 'v12.3.0'; no app code or secrets modified. [reviewer: 928d0e4d-37af-415f-9db2-a961cd0459c7]
