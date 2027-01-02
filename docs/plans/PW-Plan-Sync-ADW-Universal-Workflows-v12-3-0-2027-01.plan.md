@@ -1,14 +1,16 @@
-﻿---
+---
 title: Plan - Chore: Sync ADW Universal Workflows v12.3.0
-ticket:
-status: draft
-priority:
-state:
-due:
+ticket: https://app.notion.com/p/PW-Plan-Chore-Sync-ADW-Universal-Workflows-v12-3-0-4490b9c6786f818fa2f1c589361d6463
+status: planned
+priority: 
+state: 
+due: 
 appetite: S
-version:
-impact:
-dependsOn:
+version: 
+impact: 
+dependsOn: 
+devTicketKey: PW:PW-Plan-Sync-ADW-Universal-Workflows-v12-3-0-2027-01
+agent: Gemini
 ---
 # Sync ADW Universal Workflows v12.3.0
 
@@ -27,11 +29,11 @@ None
 
 ## Acceptance criteria
 
-- [ ] AC1: Reusable workflows (`plan-check.yml` and `ticket-done.yml`) pin `@v12.3.0` with single-quoted `workflow-ref: 'v12.3.0'`.
+- [x] AC1: Reusable workflows (`plan-check.yml` and `ticket-done.yml`) pin `@v12.3.0` with single-quoted `workflow-ref: 'v12.3.0'`. verified: plan-check.yml and ticket-done.yml pinned to @v12.3.0 with single-quoted workflow-ref: 'v12.3.0'
 
 ## Steps
 
-- [ ] Sync universal workflows via `sync.mjs --universal --pin v12.3.0`. (AC1)
+- [x] Sync universal workflows via `sync.mjs --universal --pin v12.3.0`. (AC1) verified: Synced via sync.mjs --universal --pin v12.3.0 and pre-push/CI build checks passed
 
 ## Risks
 
